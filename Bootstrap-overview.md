@@ -55,4 +55,4 @@ Regular HTML, just that you can add, for example, `text-danger` as a class of `s
 
 ### Bonus
 
-Bootstrap has a class called well that can create a visual sense of depth for your columns.
+Bootstrap has a class called _well_ that can create a visual sense of depth for your columns. The order of divs goes: row -> col -> well.
